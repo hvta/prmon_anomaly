@@ -1,0 +1,68 @@
+{
+  "Avg": {
+    "gpufbmem": 0.0,
+    "gpumempct": 0.0,
+    "gpusmpct": 0.0,
+    "ngpus": 0.0,
+    "nprocs": 1.0,
+    "nthreads": 1.0,
+    "pss": 489698.0,
+    "rchar": 5493.0,
+    "read_bytes": 20480.0,
+    "rss": 492428.0,
+    "rx_bytes": 440.0,
+    "rx_packets": 6.666,
+    "swap": 0.0,
+    "tx_bytes": 440.0,
+    "tx_packets": 6.666,
+    "vmem": 982924.0,
+    "wchar": 74.166,
+    "write_bytes": 0.0
+  },
+  "HW": {
+    "cpu": {
+      "CPUs": 8,
+      "CoresPerSocket": 4,
+      "ModelName": "11th Gen Intel(R) Core(TM) i7-11370H @ 3.30GHz",
+      "Sockets": 1,
+      "ThreadsPerCore": 2
+    },
+    "gpu": {
+      "gpu_0": {
+        "name": "NVIDIA GeForce MX450",
+        "sm_freq": 2100,
+        "total_mem": 2097152
+      },
+      "nGPU": 1
+    },
+    "mem": {
+      "MemTotal": 8024088
+    }
+  },
+  "Max": {
+    "gpufbmem": 0,
+    "gpumempct": 0,
+    "gpusmpct": 0,
+    "ngpus": 0,
+    "nprocs": 1,
+    "nthreads": 1,
+    "pss": 489698,
+    "rchar": 6592,
+    "read_bytes": 24576,
+    "rss": 492428,
+    "rx_bytes": 528,
+    "rx_packets": 8,
+    "stime": 0,
+    "swap": 0,
+    "tx_bytes": 528,
+    "tx_packets": 8,
+    "utime": 0,
+    "vmem": 982924,
+    "wchar": 89,
+    "write_bytes": 0,
+    "wtime": 120
+  },
+  "prmon": {
+    "Version": "3.2.0"
+  }
+}
